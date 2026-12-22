@@ -1,0 +1,2 @@
+{"engine": "relay_tolerance", "description": "Synthetic 50 mm / 100 mm relay, 1 % focal length tolerance, spacing as built",
+ "inputs": {"wavelength_nm": 1064, "input_diameter_mm": 3.0, "f1_mm": 50.0, "f2_mm": 100.0, "focus_adjusted": false}}

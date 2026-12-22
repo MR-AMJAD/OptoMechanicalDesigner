@@ -1,0 +1,196 @@
+{
+  "clearances": [
+    {
+      "distance_mm": 7.199871439374678,
+      "name": "Retaining ring 2 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 7.2880247009629695,
+      "name": "Cell 2 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 8.19986870776488,
+      "name": "Lens 2 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 8.426872197407183,
+      "name": "Spacer 1 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 9.449987658250235,
+      "name": "Cell 1 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 9.54164978629478,
+      "name": "Retaining ring 1 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 10.449985008295254,
+      "name": "Lens 1 / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 10.799868707764881,
+      "name": "Lens tube / beam envelope",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.0,
+      "name": "Cell 1 / Spacer 1",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.0,
+      "name": "Cell 2 / Spacer 1",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.00019931244587058716,
+      "name": "Cell 2 / Lens 2",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.00019931244587058716,
+      "name": "Lens 2 / Retaining ring 2",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.00041595735763758584,
+      "name": "Cell 1 / Lens 1",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.00041595735763758584,
+      "name": "Lens 1 / Retaining ring 1",
+      "state": "contact"
+    },
+    {
+      "distance_mm": 0.05000000000000071,
+      "name": "Cell 1 / Retaining ring 1",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.05000000000000071,
+      "name": "Cell 1 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.05000000000000071,
+      "name": "Cell 2 / Retaining ring 2",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.05000000000000071,
+      "name": "Cell 2 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.05000000000000071,
+      "name": "Spacer 1 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 0.9967621633951893,
+      "name": "Retaining ring 1 / Spacer 1",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 2.0000000000000018,
+      "name": "Retaining ring 1 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 2.0000000000000018,
+      "name": "Retaining ring 2 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 2.112515709094707,
+      "name": "Lens 2 / Spacer 1",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 2.6000000000000014,
+      "name": "Lens 1 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 2.6000000000000014,
+      "name": "Lens 2 / Lens tube",
+      "state": "clear"
+    },
+    {
+      "distance_mm": 3.6458290228193233,
+      "name": "Lens 1 / Spacer 1",
+      "state": "clear"
+    }
+  ],
+  "metrics": {
+    "cell_diameter_mm": 30.5,
+    "interferences": 0,
+    "length_mm": 160.12869914848946,
+    "lens_face_chord_error_um": 0.3937759646532868,
+    "mass_metal_g": 208.97901269678874,
+    "mass_total_g": 222.2280317794562,
+    "min_beam_clearance_mm": 7.199871439374678,
+    "outer_diameter_mm": 35.6,
+    "parts": 8
+  },
+  "ok": true,
+  "parts": [
+    {
+      "id": "cell1",
+      "label": "Cell 1",
+      "mass_g": 5.841802534924512,
+      "volume_mm3": 2163.6305684905597
+    },
+    {
+      "id": "lens1",
+      "label": "Lens 1",
+      "mass_g": 7.155152542044495,
+      "volume_mm3": 2862.0610168177977
+    },
+    {
+      "id": "ring1",
+      "label": "Retaining ring 1",
+      "mass_g": 0.8482300164692445,
+      "volume_mm3": 314.15926535897944
+    },
+    {
+      "id": "cell2",
+      "label": "Cell 2",
+      "mass_g": 5.84180253492455,
+      "volume_mm3": 2163.630568490574
+    },
+    {
+      "id": "lens2",
+      "label": "Lens 2",
+      "mass_g": 6.093866540622944,
+      "volume_mm3": 2437.5466162491775
+    },
+    {
+      "id": "ring2",
+      "label": "Retaining ring 2",
+      "mass_g": 0.8482300164692105,
+      "volume_mm3": 314.1592653589668
+    },
+    {
+      "id": "spacer1",
+      "label": "Spacer 1",
+      "mass_g": 83.20295815057588,
+      "volume_mm3": 30815.91042613921
+    },
+    {
+      "id": "tube",
+      "label": "Lens tube",
+      "mass_g": 112.39598944342535,
+      "volume_mm3": 41628.14423830568
+    }
+  ]
+}

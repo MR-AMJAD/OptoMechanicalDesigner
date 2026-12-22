@@ -1,0 +1,9 @@
+{
+  "engine": "lens_cell",
+  "inputs": {
+    "lens_diameter_mm": 25.4,
+    "lens_edge_thickness_mm": 4.0,
+    "seat_lip_mm": 1.0,
+    "wall_mm": 2.5
+  }
+}

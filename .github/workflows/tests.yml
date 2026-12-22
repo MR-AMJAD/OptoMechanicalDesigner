@@ -1,0 +1,61 @@
+# Tests of OptoMechanicalDesigner on GitHub-hosted runners.  The shared library opticalagent-core is taken from the OpticalAgent repository,
+# because the packages are installed from source and are not on PyPI.
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: OptoMechanicalDesigner
+      - uses: actions/checkout@v6
+        with:
+          repository: MR-AMJAD/OpticalAgent
+          path: OpticalAgent
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install from source
+        run: python -m pip install ./OpticalAgent/packages/opticalagent-core ./OptoMechanicalDesigner
+      - name: Run the tests against the installed package
+        working-directory: OptoMechanicalDesigner
+        run: python -m unittest discover -s tests -v
+
+  cad:
+    name: STEP export with CadQuery, Python 3.12 on ubuntu-latest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: OptoMechanicalDesigner
+      - uses: actions/checkout@v6
+        with:
+          repository: MR-AMJAD/OpticalAgent
+          path: OpticalAgent
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install from source with the cad extra
+        run: python -m pip install ./OpticalAgent/packages/opticalagent-core "./OptoMechanicalDesigner[cad]"
+      - name: Run the tests, including those that need CadQuery
+        working-directory: OptoMechanicalDesigner
+        run: python -m unittest discover -s tests -v

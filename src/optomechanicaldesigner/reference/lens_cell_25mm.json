@@ -1,0 +1,2 @@
+{"engine": "lens_cell", "description": "Lens cell for a 25.4 mm reference lens",
+ "inputs": {"lens_diameter_mm": 25.4}}

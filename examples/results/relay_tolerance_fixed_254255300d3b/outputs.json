@@ -1,0 +1,72 @@
+{
+  "compensated": false,
+  "failure_counts": {
+    "defocus_waves": 1086,
+    "pointing_mrad": 86
+  },
+  "limits": {
+    "defocus_waves": [
+      null,
+      0.1
+    ],
+    "pointing_mrad": [
+      null,
+      0.5
+    ]
+  },
+  "parameters": [
+    {
+      "distribution": "normal",
+      "name": "f1_mm",
+      "nominal": 50.0,
+      "sigma_k": 3.0,
+      "tolerance": 0.5,
+      "unit": "mm"
+    },
+    {
+      "distribution": "normal",
+      "name": "f2_mm",
+      "nominal": 100.0,
+      "sigma_k": 3.0,
+      "tolerance": 1.0,
+      "unit": "mm"
+    },
+    {
+      "distribution": "normal",
+      "name": "spacing_mm",
+      "nominal": 150.0,
+      "sigma_k": 3.0,
+      "tolerance": 0.2,
+      "unit": "mm"
+    },
+    {
+      "distribution": "normal",
+      "name": "decentre_1_mm",
+      "nominal": 0.0,
+      "sigma_k": 3.0,
+      "tolerance": 0.05,
+      "unit": "mm"
+    },
+    {
+      "distribution": "normal",
+      "name": "decentre_2_mm",
+      "nominal": 0.0,
+      "sigma_k": 3.0,
+      "tolerance": 0.05,
+      "unit": "mm"
+    }
+  ],
+  "passed": 872,
+  "recomputed": {
+    "matches_stored": true,
+    "passed": 872,
+    "yield": 0.436
+  },
+  "samples": 2000,
+  "seed": 7,
+  "wilson95": [
+    0.4144103752794878,
+    0.4578350067763762
+  ],
+  "yield": 0.436
+}

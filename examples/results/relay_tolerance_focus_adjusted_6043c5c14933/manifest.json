@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "relay_tolerance",
+  "engine_source_sha256": "2ebf697766ec2021ace9333cbc4a905cb351458d93d9a88c226b929d989ce9bb",
+  "files": {
+    "inputs.json": "c819610344d71afbc953a513106fcd4f5bda69ea4536bdd601bf5e33748ef144",
+    "outputs.json": "7f74d4930bdaa731572127fd1443f61a7931ba720581bed4f2b023a3f51d2703"
+  },
+  "inputs_digest": "eb2dff9e2360a792c27b9c35cf9ad560dc9ce128367672c19cedf988a84baa9e",
+  "origin": "public-core",
+  "outputs_digest": "6c00453935f9935dc14364c55587f156464dc395d9865d13076134f717bd03ec",
+  "package": "optomechanicaldesigner",
+  "package_version": "0.9.0",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

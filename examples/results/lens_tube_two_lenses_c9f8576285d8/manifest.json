@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "lens_tube",
+  "engine_source_sha256": "2ebf697766ec2021ace9333cbc4a905cb351458d93d9a88c226b929d989ce9bb",
+  "files": {
+    "inputs.json": "a05e9d159b59c316a616326060dab72e9adb32f061df231848ca126d1545131b",
+    "outputs.json": "4ae03b2782ec9af0ded5d839794a61ebd327818307798463e7f9cd0ac34a7c9a"
+  },
+  "inputs_digest": "9335c6ed14e7451a8d006a8314f453c55803d0a1273904e38553af5bab17ad5c",
+  "origin": "public-core",
+  "outputs_digest": "f4129e2d4139c0d0d6009ce2bc5493bcb18c5d45afce6b2e7b7c285e8d0fcfc1",
+  "package": "optomechanicaldesigner",
+  "package_version": "0.9.0",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

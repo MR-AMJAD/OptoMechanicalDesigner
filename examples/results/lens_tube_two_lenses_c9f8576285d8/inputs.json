@@ -1,0 +1,21 @@
+{
+  "engine": "lens_tube",
+  "inputs": {
+    "input_diameter_mm": 3.0,
+    "lenses": [
+      {
+        "diameter_mm": 25.4,
+        "f_mm": 50.0,
+        "gap_after_mm": 150.0,
+        "label": "Lens 1"
+      },
+      {
+        "diameter_mm": 25.4,
+        "f_mm": 100.0,
+        "label": "Lens 2"
+      }
+    ],
+    "min_clearance_mm": 0.5,
+    "wavelength_nm": 1064
+  }
+}

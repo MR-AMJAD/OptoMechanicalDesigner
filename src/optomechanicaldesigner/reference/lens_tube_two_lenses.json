@@ -1,0 +1,4 @@
+{"engine": "lens_tube", "description": "Synthetic 50 mm / 100 mm afocal pair in one tube, 3 mm input beam at 1064 nm",
+ "inputs": {"wavelength_nm": 1064, "input_diameter_mm": 3.0,
+            "lenses": [{"label": "Lens 1", "f_mm": 50.0, "diameter_mm": 25.4, "gap_after_mm": 150.0},
+                       {"label": "Lens 2", "f_mm": 100.0, "diameter_mm": 25.4}]}}

@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>OptoMechanicalDesigner examples</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:960px;margin:2em auto;color:#1d2433}h1{font-size:1.5em}h2{font-size:1.15em;border-bottom:1px solid #d5dae3;padding-bottom:.2em}table{border-collapse:collapse;margin:.5em 0}td,th{border:1px solid #d5dae3;padding:.25em .6em;text-align:left;font-variant-numeric:tabular-nums}th{background:#f2f4f8}.note{color:#5a6475}pre{background:#f6f8fa;padding:.6em;overflow:auto}</style></head><body><h1>OptoMechanicalDesigner examples</h1><p class='note'>Simulation results from synthetic reference parameters unless a value is labelled measured or commercial verification.</p><h2>Assumptions</h2><ul><li>All component values are synthetic reference parameters defined for these examples; none describes a real instrument.</li></ul><h2>lens_cell_25mm: Lens cell for a 25.4 mm reference lens</h2><table><tr><th>bore_diameter_mm</th><td>25.5</td></tr><tr><th>clear_aperture_diameter_mm</th><td>23.4</td></tr><tr><th>length_mm</th><td>10</td></tr><tr><th>mass_g</th><td>5.8418</td></tr><tr><th>model</th><td>solid of revolution; thread modelled as a plain counterbore</td></tr><tr><th>outer_diameter_mm</th><td>30.5</td></tr><tr><th>parameters.density_g_cm3</th><td>2.7</td></tr><tr><th>parameters.lens_diameter_mm</th><td>25.4</td></tr><tr><th>parameters.lens_edge_thickness_mm</th><td>4</td></tr><tr><th>parameters.min_wall_mm</th><td>1</td></tr><tr><th>parameters.radial_clearance_mm</th><td>0.05</td></tr><tr><th>parameters.ring_thread_depth_mm</th><td>0.6</td></tr><tr><th>parameters.ring_thread_length_mm</th><td>4</td></tr><tr><th>parameters.seat_depth_mm</th><td>2</td></tr><tr><th>parameters.seat_lip_mm</th><td>1</td></tr><tr><th>parameters.wall_mm</th><td>2.5</td></tr><tr><th>valid</th><td>True</td></tr><tr><th>volume_mm3</th><td>2163.63</td></tr></table><h2>lens_tube_two_lenses: Synthetic 50 mm / 100 mm afocal pair in one tube, 3 mm input beam at 1064 nm</h2><table><tr><th>metrics.cell_diameter_mm</th><td>30.5</td></tr><tr><th>metrics.interferences</th><td>0</td></tr><tr><th>metrics.length_mm</th><td>160.129</td></tr><tr><th>metrics.lens_face_chord_error_um</th><td>0.393776</td></tr><tr><th>metrics.mass_metal_g</th><td>208.979</td></tr><tr><th>metrics.mass_total_g</th><td>222.228</td></tr><tr><th>metrics.min_beam_clearance_mm</th><td>7.19987</td></tr><tr><th>metrics.outer_diameter_mm</th><td>35.6</td></tr><tr><th>metrics.parts</th><td>8</td></tr><tr><th>ok</th><td>True</td></tr></table><h2>relay_tolerance_fixed: Synthetic 50 mm / 100 mm relay, 1 % focal length tolerance, spacing as built</h2><table><tr><th>compensated</th><td>False</td></tr><tr><th>failure_counts.defocus_waves</th><td>1086</td></tr><tr><th>failure_counts.pointing_mrad</th><td>86</td></tr><tr><th>limits.defocus_waves</th><td>[None, 0.1]</td></tr><tr><th>limits.pointing_mrad</th><td>[None, 0.5]</td></tr><tr><th>passed</th><td>872</td></tr><tr><th>recomputed.matches_stored</th><td>True</td></tr><tr><th>recomputed.passed</th><td>872</td></tr><tr><th>recomputed.yield</th><td>0.436</td></tr><tr><th>samples</th><td>2000</td></tr><tr><th>seed</th><td>7</td></tr><tr><th>yield</th><td>0.436</td></tr></table><h2>relay_tolerance_focus_adjusted: Synthetic 50 mm / 100 mm relay, 1 % focal length tolerance, spacing adjusted for focus</h2><table><tr><th>compensated</th><td>True</td></tr><tr><th>failure_counts.defocus_waves</th><td>0</td></tr><tr><th>failure_counts.pointing_mrad</th><td>86</td></tr><tr><th>limits.defocus_waves</th><td>[None, 0.1]</td></tr><tr><th>limits.pointing_mrad</th><td>[None, 0.5]</td></tr><tr><th>passed</th><td>1914</td></tr><tr><th>recomputed.matches_stored</th><td>True</td></tr><tr><th>recomputed.passed</th><td>1914</td></tr><tr><th>recomputed.yield</th><td>0.957</td></tr><tr><th>samples</th><td>2000</td></tr><tr><th>seed</th><td>7</td></tr><tr><th>yield</th><td>0.957</td></tr></table><h2>Model validity</h2><ul><li>first-order thin lenses</li><li>independent normal distributions</li><li>lenses are equi-curved envelopes</li><li>solid of revolution</li><li>solids of revolution</li><li>threads modelled as plain cylinders</li><li>tolerances are assumptions</li></ul><h2>Reproducibility</h2><pre>{
+  &quot;command&quot;: &quot;python -m optomechanicaldesigner examples&quot;,
+  &quot;package_version&quot;: &quot;0.9.0&quot;,
+  &quot;runs&quot;: [
+    {
+      &quot;engine&quot;: &quot;lens_cell&quot;,
+      &quot;example&quot;: &quot;lens_cell_25mm&quot;,
+      &quot;run_folder&quot;: &quot;lens_cell_25mm_9f4fa56e20ec&quot;
+    },
+    {
+      &quot;engine&quot;: &quot;lens_tube&quot;,
+      &quot;example&quot;: &quot;lens_tube_two_lenses&quot;,
+      &quot;run_folder&quot;: &quot;lens_tube_two_lenses_c9f8576285d8&quot;
+    },
+    {
+      &quot;engine&quot;: &quot;relay_tolerance&quot;,
+      &quot;example&quot;: &quot;relay_tolerance_fixed&quot;,
+      &quot;run_folder&quot;: &quot;relay_tolerance_fixed_254255300d3b&quot;
+    },
+    {
+      &quot;engine&quot;: &quot;relay_tolerance&quot;,
+      &quot;example&quot;: &quot;relay_tolerance_focus_adjusted&quot;,
+      &quot;run_folder&quot;: &quot;relay_tolerance_focus_adjusted_6043c5c14933&quot;
+    }
+  ]
+}</pre></body></html>

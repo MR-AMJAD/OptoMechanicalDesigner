@@ -1,0 +1,17 @@
+{
+  "engine": "relay_tolerance",
+  "inputs": {
+    "decentre_tolerance_mm": 0.05,
+    "f1_mm": 50.0,
+    "f2_mm": 100.0,
+    "focal_tolerance_rel": 0.01,
+    "focus_adjusted": false,
+    "input_diameter_mm": 3.0,
+    "max_defocus_waves": 0.1,
+    "max_pointing_mrad": 0.5,
+    "samples": 2000,
+    "seed": 7,
+    "spacing_tolerance_mm": 0.2,
+    "wavelength_nm": 1064
+  }
+}
